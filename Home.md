@@ -1,1 +1,1 @@
-Welcome to the intent-intercept wiki!
+Since there is no more activity in this repository the app is now maintained at https://github.com/k3b/intent-intercept/ and available on [f-droid.org](https://f-droid.org/packages/de.k3b.android.intentintercept/)
